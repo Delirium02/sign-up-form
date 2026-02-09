@@ -1,0 +1,88 @@
+/* CSS Reset */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+@font-face {
+    font-family: norse;
+    src: url(./fonts/norse/Norse.otf) format("opentype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+/* Custom CSS */
+
+body {
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+}
+
+.sidebar-image {
+    position: relative;
+    flex: 0.5;
+    overflow: hidden;
+}
+
+.background-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.overlay-text {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    z-index: 10;
+    width: 100%;
+    padding: 10px;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    text-align: center;
+    font-family: norse;
+    font-size: 50px;
+
+    /* Center image and text horizontally */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay-text img {
+    height: auto;
+    max-width: 100px;
+}
+
+.img-credit {
+    position: absolute;
+    top: 98%;
+    left: 50%;
+    z-index: 10;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-size: 12px;
+}
+
+.form-section {
+    flex: 1;
+    background-color: #ccc;
+}
