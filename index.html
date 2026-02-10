@@ -27,42 +27,48 @@
                 <p>Please fill out the information below to complete your sign up and create a new account</p>
             </div>
             <div class="form-input">
-                <h3>Let's Do This!</h3>
-                <form action="" class="input-container">
+                <h3>Let's do this!</h3>
+                <form action="" class="input-container" id="sign-up">
                     <div class="row">
                         <div class="field-group">
-                            <label for="first-name">First Name:</label>
-                            <input type="text" id="first-name" name="first-name">
+                            <label for="first-name">FIRST NAME</label>
+                            <input type="text" id="first-name" name="first-name" placeholder="Michael" required>
+                            <span class="error-msg">* Please enter your first name</span>
                         </div>
                         <div class="field-group">
-                            <label for="last-name">Last Name:</label>
-                            <input type="text" id="last-name" name="last-name">
+                            <label for="last-name">LAST NAME</label>
+                            <input type="text" id="last-name" name="last-name" placeholder="Anderson" required>
+                            <span class="error-msg">* Please enter your last name</span>
                         </div>
                     </div>
                     <div class="row">
                         <div class="field-group">
-                            <label for="email">Email:</label>
-                            <input type="email" id="email" name="email">
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                            <span class="error-msg">* Please enter a valid email address</span>
                         </div>
                         <div class="field-group">
-                            <label for="phone-number">Phone Number</label>
-                            <input type="number" id="phone-number" name="phone-number">
+                            <label for="phone-number">PHONE NUMBER</label>
+                            <input type="tel" id="phone-number" name="phone-number" placeholder="10-digit phone number" pattern="[0-9]{10}">
+                            <span class="error-msg">Phone number should be 10 digits</span>
                         </div>
                     </div>
                     <div class="row">
                         <div class="field-group">
-                            <label for="password">Password:</label>
-                            <input type="password" id="password" name="password">
+                            <label for="password">PASSWORD</label>
+                            <input minlength="8" maxlength="16" class="password" type="password" id="password" name="password" placeholder="Must be between 8-16 characters" required>
+                            <span class="error-msg">* Password has to be a minimum of 8 characters</span>
                         </div>
                         <div class="field-group">
-                            <label for="confirm-password">Confirm Password:</label>
-                            <input type="password" id="confirm-password" name="confirm-password">
+                            <label for="confirm-password">CONFIRM PASSWORD</label>
+                            <input minlength="8" maxlength="16" class="password" type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter your password" required>
+                            <span class="error-msg">* Passwords do not match</span>
                         </div>
                     </div>
                 </form>
             </div>
             <div class="form-submit">
-                <button class="submit-button">Create Account</button>
+                <button form="sign-up" class="submit-button" type="submit">Create Account</button>
             </div>
         </section>
     </div>
