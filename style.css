@@ -23,7 +23,7 @@ body {
 /* Custom CSS */
 
 body {
-    height: 100vh;
+    min-height: 100vh;
 }
 
 .container {
@@ -104,19 +104,15 @@ body {
 .form-input {
     display: flex;
     justify-content: center;
-    align-items: start;
     flex-direction: column;
     padding: 20px;
     flex: 1;
     width: 100%;
+    gap: 20px;
 
     background-color: #d6b7e7;
     z-index: 5;
     box-shadow: 2px 4px 10px #8b8b8b;
-}
-
-.form-input h3 {
-    padding-bottom: 10px;
 }
 
 .input-container {
@@ -124,6 +120,8 @@ body {
     flex-direction: column;
     gap: 20px;
     width: 100%;
+    color: #505050;
+    font-size: 14px;
 }
 
 .row {
@@ -135,14 +133,43 @@ body {
 .field-group {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 2px;
+}
+
+.error-msg {
+    padding-top: 4px;
+    display: none;
+}
+
+input:user-invalid + .error-msg {
+    display: block;
+    color: rgb(177, 0, 0);
 }
 
 input {
+    width: 20vw;
     padding: 7px;
     border: 1px solid #E5E7EB;
     border-radius: 5px;
     box-shadow: 1px 2px 3px -1px #505050;
+    font-size: 16px;
+}
+
+input:focus {
+    border: 2px solid #0016ba;
+    outline: none;
+}
+
+input::placeholder {
+    opacity: 0.5;
+}
+
+.password:user-invalid {
+    border: 1px solid red;
+}
+
+.password:focus:valid {
+    border: 2px solid green;
 }
 
 .form-submit {
@@ -159,13 +186,17 @@ input {
     background-color: #5d486d;
     box-shadow: 1px 2px 3px #323232;
     transition: transform 0.2s;
-    font-size: inherit;
+    font-size: 16px;
 }
 
 .submit-button:hover {
     cursor: pointer;
     transform: scale(1.02);
     background-color: #4f3c5c;
-    font-size: inherit;
+}
+
+.submit-button:active {
+    transform: scale(0.98);
+    background-color: #3f2f4b;
 }
 
